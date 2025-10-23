@@ -1,0 +1,2 @@
+# Kal
+apt install git
